@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="62" height="48" viewBox="0 0 62 48" role="img" aria-label="X">
+<title>X</title>
+<style>text{font-family:Inter, -apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Helvetica, Arial, sans-serif} .m{font-family:'SF Mono', Menlo, Consolas, monospace}
+@keyframes nefes{0%,100%{opacity:.55}50%{opacity:.9}} @keyframes suz{0%,100%{transform:translateY(0)}50%{transform:translateY(-6px)}}
+.glow{animation:nefes 6s ease-in-out infinite} .chip{animation:suz 5s ease-in-out infinite} .chip2{animation:suz 6s ease-in-out infinite 1s} .chip3{animation:suz 7s ease-in-out infinite .5s}
+@media (prefers-reduced-motion: reduce){.glow,.chip,.chip2,.chip3{animation:none}}</style>
+<rect x="1" y="1" width="60" height="46" rx="23.0" fill="none" stroke="rgba(0,0,0,0.08)"/><text x="31" y="29.8" text-anchor="middle" font-size="16" font-weight="500" fill="#1D1D1F">X</text></svg>
